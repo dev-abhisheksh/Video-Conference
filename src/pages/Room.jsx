@@ -15,7 +15,7 @@ const Room = () => {
             sharedLinks: [
                 {
                     name: "Copy Link",
-                    url: `http://localhost:3000/room/${roomId}`
+                    url: `https://video-app-v1.vercel.app/room/${roomId}`
                 }
             ],
             scenario: {
